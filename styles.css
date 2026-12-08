@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 8px;
+}
+
+.hero-section {
+    background-color: #1F2937;
+}
+
+.navbar, .nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    padding: 0;
+    gap: 24px;
+    color: #E5E7EB;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f9FAF8;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9FAF8;
+}
+
+.btn-primary {
+    background-color: #3882F6;
+    color: white;
+    border-radius: 5px;
+    padding: 8px;
+}
+
+.hero-image {
+    background-color: #6D747D;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
